@@ -1,0 +1,14 @@
+{
+  "name": "sweetshop-testing",
+  "version": "1.0.0",
+  "description": "Testing Sweet Shop website with Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "author": "Tarik Spahic (220302224)",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
